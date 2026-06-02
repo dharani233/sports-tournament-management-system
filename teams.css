@@ -1,0 +1,40 @@
+body {
+  background-color: #f8f9fa;
+}
+
+h2 {
+  font-weight: bold;
+}
+
+.team-card img {
+  height: 180px;
+  object-fit: cover;
+}
+
+.card {
+  border-radius: 12px;
+}
+
+button {
+  border-radius: 8px;
+}
+body{
+  background-image: url('https://img.freepik.com/free-photo/sports-tools_53876-138077.jpg?semt=ais_user_personalization&w=740&q=80');
+  background-repeat:repeat ;
+  background-size: cover;
+};
+
+.add-team-form {
+  max-width: 380px;
+}
+.card {
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+h2{
+  color: rgb(29, 29, 54);
+}

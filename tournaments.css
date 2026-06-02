@@ -1,0 +1,35 @@
+body {
+  background: #f4f6f9;
+}
+
+.page-header {
+  background: linear-gradient(rgba(0,0,80,0.7), rgba(0,0,80,0.7)),
+              url('https://images.unsplash.com/photo-1517649763962-0c623066013b');
+  background-size: cover;
+  background-position: center;
+  padding: 80px 0;
+}
+
+.card {
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.badge-sport {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}.card-img-top {
+  height: 280px;      /* before 200px irundha reduce */
+  object-fit: cover;  /* image stretch aagathu */
+}
+body{
+  background-image: url('https://img.freepik.com/free-photo/people-soccer-stadium_23-2151548540.jpg?semt=ais_user_personalization&w=740&q=80');
+  background-repeat:repeat ;
+  background-size: cover;
+};

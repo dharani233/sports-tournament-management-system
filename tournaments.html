@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tournaments | Sports Hub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./tournaments.css">
+</head>
+<!-- 🔹 Tournament Details Modal -->
+<div class="modal fade" id="detailsModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title" id="modalTitle">Tournament Details</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <img id="modalImage" class="img-fluid mb-3 rounded">
+
+        <p><strong>Sport:</strong> <span id="modalSport"></span></p>
+        <p><strong>Date:</strong> <span id="modalDate"></span></p>
+        <p><strong>Location:</strong> <span id="modalLocation"></span></p>
+        <p><strong>Description:</strong></p>
+        <p id="modalDescription"></p>
+
+        <button class="btn btn-success w-100">Register Now</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+<!-- 🔹 Add Tournament Modal -->
+<div class="modal fade" id="addTournamentModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Add Tournament</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+        <form id="addTournamentForm">
+          <input type="text" id="tName" class="form-control mb-2" placeholder="Tournament Name" required>
+
+          <select id="tSport" class="form-select mb-2" required>
+            <option value="">Select Sport</option>
+            <option>Football</option>
+            <option>Cricket</option>
+            <option>Basketball</option>
+          </select>
+
+          <input type="date" id="tDate" class="form-control mb-2" required>
+
+          <input type="text" id="tLocation" class="form-control mb-2" placeholder="Location" required>
+
+          <input type="text" id="tImage" class="form-control mb-2" placeholder="Image URL">
+
+          <textarea id="tDescription" class="form-control mb-2" placeholder="Description"></textarea>
+
+          <button type="submit" class="btn btn-success w-100">Add Tournament</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</div>
+<body>
+
+<!-- 🔹 Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">🏆 Sports Hub</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="./home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="./tournaments.html">Tournaments</a></li>
+        <li class="nav-item"><a class="nav-link" href="./teams.html">Teams</a></li>
+        <li class="nav-item"><a class="nav-link" href="./community.html">Community</a></li>
+        <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
+        <li class="nav-item">
+          <a class="btn btn-success ms-2" href="./register.html">Register</a>
+          <a class="btn btn-outline-light ms-2" href="./login.html">Login</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- 🔹 Header -->
+<section class="page-header text-center text-white">
+  <div class="container">
+    <h1>Explore Tournaments</h1>
+    <p>Find and join your favorite sports competitions</p>
+  </div>
+</section>
+<div class="container my-3 text-end">
+  <button class="btn btn-success" data-bs-toggle="modal" data-bs-target="#addTournamentModal">
+    + Add Tournament
+  </button>
+</div>
+
+<!-- 🔹 Filter Section -->
+<div class="container my-4">
+  <div class="row g-3">
+    <div class="col-md-4">
+      <input type="text" id="searchInput" class="form-control" placeholder="Search tournament...">
+    </div>
+    <div class="col-md-4">
+      <select id="categoryFilter" class="form-select">
+        <option value="All">All Sports</option>
+        <option value="Football">Football</option>
+        <option value="Cricket">Cricket</option>
+        <option value="Basketball">Basketball</option>
+      </select>
+    </div>
+  </div>
+</div>
+<hr>
+<h5 class="text-center text-danger">Tournament Starts In:</h5>
+<div class="text-center fs-4 fw-bold" id="countdownTimer"></div>
+
+<!-- 🔹 Tournament Cards -->
+<div class="container">
+  <div class="row" id="tournamentContainer">
+    <!-- JS will load cards here -->
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- JS -->
+<script src="./tournaments.js"></script>
+
+</body>
+</html>
